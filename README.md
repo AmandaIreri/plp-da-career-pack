@@ -10,7 +10,6 @@ This repository collects my job-search material from the PLP Data Analysis progr
 |---|---|
 | GitHub profile | https://github.com/AmandaIreri |
 | LinkedIn profile | https://www.linkedin.com/in/ireri-amanda |
-| LinkedIn capstone post | _will add the link to my post here after I publish it_ |
 | Behance (design portfolio) | https://www.behance.net/amandairerii |
 
 ## Pinned repositories
@@ -25,8 +24,8 @@ This repository collects my job-search material from the PLP Data Analysis progr
 
 | Assignment | Repository |
 |---|---|
-| A1 | _add link_ |
-| A2 | _add link_ |
+| A1 | https://github.com/AmandaIreri/plp-da-a1-gikomba-stall-analysis |
+| A2 | https://github.com/AmandaIreri/plp-da-a2-rainfall-advisory |
 | A3 · Duka sales and agent cleanup | https://github.com/AmandaIreri/plp-da-a3-duka-sales-and-agent-cleanup |
 | A4 · Student EDA and board report | https://github.com/AmandaIreri/plp-da-a4-student-eda-and-board-report |
 | A5 · PesaPap growth analytics | https://github.com/AmandaIreri/plp-da-a7-pesapap-growth-analytics |
